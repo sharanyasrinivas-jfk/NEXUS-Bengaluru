@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: ${JDBC_URL:jdbc:postgresql://localhost:5432/roadsafety}
+    username: ${DB_USER:roadsafety}
+    password: ${POSTGRES_PASSWORD}
+  mvc.problemdetails.enabled: true
+  flyway:
+    baseline-on-migrate: true
+    baseline-version: 0
+    locations: filesystem:${MIGRATIONS_DIR:../db/migration}
+app:
+  jwt-secret: ${JWT_SECRET}            # at least 32 bytes, no default
+  admin-username: ${ADMIN_USERNAME:admin}
+  admin-password: ${ADMIN_PASSWORD:}   # creates the first administrator if set
+management:
+  endpoints.web.exposure.include: health,metrics

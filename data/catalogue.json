@@ -1,0 +1,35 @@
+[
+  {
+    "source_id": "btp-station-crashes-2024",
+    "name": "Station-wise Total Crashes and Fatal Crashes 2024",
+    "publisher": "Bengaluru Traffic Police, via OpenCity",
+    "url": "https://data.opencity.in/dataset/bengaluru-road-crashes-data/resource/e59bc255-7b94-49df-b934-9b40fb2cc741",
+    "licence": "Public Domain (as shown on the resource page)",
+    "period": "2024",
+    "coverage": "By traffic police station",
+    "file_type": "CSV",
+    "headers_verified": true
+  },
+  {
+    "source_id": "btp-crashes-2007-2024",
+    "name": "Road Crashes from 2007 to 2024",
+    "publisher": "Bengaluru Traffic Police, via OpenCity",
+    "url": "https://data.opencity.in/dataset/bengaluru-road-crashes-data/resource/road-crashes-from-2007-to-2024",
+    "licence": "Public Domain (as shown on the resource page)",
+    "period": "2007-2024",
+    "coverage": "Not stated on the resource page",
+    "file_type": "CSV",
+    "headers_verified": false
+  },
+  {
+    "source_id": "btp-jurisdictions-2022",
+    "name": "Bengaluru Traffic Police Jurisdictions Map 2022",
+    "publisher": "Bengaluru Traffic Police, via OpenCity",
+    "url": "https://data.opencity.in/dataset/bengaluru-traffic-police-jurisdictions/resource/bengaluru-traffic-police-jurisdictions-map-2022",
+    "licence": "Public Domain (as shown on the resource page)",
+    "period": "2022",
+    "coverage": "Traffic police station jurisdictions",
+    "file_type": "KML",
+    "headers_verified": true
+  }
+]

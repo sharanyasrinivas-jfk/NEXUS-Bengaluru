@@ -1,0 +1,28 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bengaluru Crash Map</title>
+<style>body{font-family:sans-serif;max-width:820px;margin:auto;padding:16px}svg{width:100%;height:auto}</style>
+<h1>Historical crashes by traffic police jurisdiction</h1>
+<p>Police-reported counts per jurisdiction, not rates and not crash locations. Grey means no matched figure.
+Darker means more. Hover over an area for its value.</p>
+<label>Exported file <input type="file" id="file" accept=".geojson,.json"></label>
+<label>Show <select id="metric"><option value="total_crashes">Total crashes</option>
+<option value="fatal_crashes">Fatal crashes</option></select></label>
+<p id="error" role="alert"></p>
+<svg id="map" role="img" aria-label="Choropleth of crash counts"></svg>
+<script src="map.js"></script>
+<script>
+  let data;
+  const byId = id => document.getElementById(id);
+  function draw() {
+    byId('error').textContent = '';
+    try { if (data) render(byId('map'), data, byId('metric').value); }
+    catch (e) { byId('map').replaceChildren(); byId('error').textContent = 'Could not draw: ' + e.message; }
+  }
+  byId('metric').onchange = draw;
+  byId('file').onchange = async event => {
+    try { data = JSON.parse(await event.target.files[0].text()); draw(); }
+    catch (e) { byId('error').textContent = 'Could not read the file: ' + e.message; }
+  };
+</script>
